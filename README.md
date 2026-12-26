@@ -5,6 +5,7 @@
 Ce projet consiste à développer une application capable de reconnaître cinq gestes de la main en temps réel à partir d'une webcam.
 
 Les cinq gestes reconnus sont :
+
 - `fist`
 - `one_finger`
 - `two_fingers`
@@ -30,7 +31,7 @@ L'objectif est de permettre la reconnaissance automatique des gestes à partir d
 ### 3.1. Cloner le projet
 
 ```bash
-git clone [[https://github.com/alaebouchikhi/HandGestureRecognition.git](https://github.com/alaebouchikhi/HandGestureRecognition.git)]
+git clone https://github.com/alaebouchikhi/HandGestureRecognition.git
 cd HandGestureRecognition
 ```
 
@@ -106,7 +107,7 @@ Le dataset contient cinq participants. Chaque participant fournit au moins 50 im
 
 Les images sont organisées par participant et par catégorie de geste.
 
-Touches utilisées :
+**Touches utilisées :**
 
 - `B` : calibrer l'arrière-plan.
 - `Espace` : enregistrer une image.
@@ -168,12 +169,12 @@ Les matrices de confusion sont enregistrées dans le dossier `results/`.
 
 ### Résultats obtenus
 
-| Modèle | Accuracy | Precision | Recall | F1-score |
-|---|---:|---:|---:|---:|
-| Pixels + KNN | 72,70 % | 78,93 % | 74,74 % | 70,21 % |
-| Pixels + SVM | 81,90 % | 86,51 % | 83,33 % | 81,80 % |
-| HOG + KNN | 94,54 % | 94,81 % | 94,62 % | 94,58 % |
-| HOG + SVM | **94,83 %** | **94,77 %** | **94,81 %** | **94,71 %** |
+| Modèle | Accuracy | Precision | Recall | F1-score | Temps moyen (ms/image) |
+|---|---:|---:|---:|---:|---:|
+| Pixels + KNN | 72,70 % | 78,93 % | 74,74 % | 70,21 % | 0,43 |
+| Pixels + SVM | 81,90 % | 86,51 % | 83,33 % | 81,80 % | 3,99 |
+| HOG + KNN | 94,54 % | 94,81 % | 94,62 % | 94,58 % | 0,11 |
+| HOG + SVM | 94,83 % | 94,77 % | 94,81 % | 94,71 % | 1,58 |
 
 Le modèle HOG + SVM obtient la meilleure accuracy avec 94,83 %.
 
@@ -195,12 +196,28 @@ Lorsqu'aucune main n'est détectée, l'application affiche le message `Aucune ma
 
 Le modèle utilisé est HOG + SVM.
 
-Touches utilisées :
+**Touches utilisées :**
 
 - `B` : calibrer l'arrière-plan.
 - `Q` : quitter l'application.
 
-## 11. Organisation des données
+## 11. Captures d'écran
+
+Les captures d'écran du projet sont disponibles dans le dossier `screenshots/`.
+
+Elles présentent :
+
+- Les différentes étapes du prétraitement et de la segmentation.
+- La reconnaissance du geste `fist`.
+- La reconnaissance du geste `one_finger`.
+- La reconnaissance du geste `two_fingers`.
+- La reconnaissance du geste `open_hand`.
+- La reconnaissance du geste `thumbs_up`.
+- Le cas où aucune main n'est détectée.
+
+Les matrices de confusion des quatre modèles sont disponibles dans le dossier `results/`.
+
+## 12. Organisation des données
 
 Les données sont réparties en deux groupes :
 
@@ -209,7 +226,7 @@ Les données sont réparties en deux groupes :
 
 Cette séparation permet d'évaluer la capacité du modèle à reconnaître les gestes d'un participant qui n'a pas participé à son entraînement.
 
-## 12. Auteurs
+## 13. Auteurs
 
 - Alae BOUCHIKHI
 - Maryame DANI
