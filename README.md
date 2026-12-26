@@ -30,7 +30,7 @@ L'objectif est de permettre la reconnaissance automatique des gestes à partir d
 ### 3.1. Cloner le projet
 
 ```bash
-git clone [URL_DU_DEPOT]
+git clone [[https://github.com/alaebouchikhi/HandGestureRecognition.git](https://github.com/alaebouchikhi/HandGestureRecognition.git)]
 cd HandGestureRecognition
 ```
 
